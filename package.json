@@ -48,8 +48,8 @@
     "lint": "oxlint"
   },
   "devDependencies": {
-    "@apollo/server": "5.5.1",
-    "@apollo/server-integration-testsuite": "5.5.1",
+    "@apollo/server": "6.0.0",
+    "@apollo/server-integration-testsuite": "6.0.0",
     "@changesets/changelog-github": "1.0.1",
     "@changesets/cli": "3.0.3",
     "@jest/globals": "30.4.1",
@@ -73,7 +73,7 @@
     "typescript": "6.0.3"
   },
   "peerDependencies": {
-    "@apollo/server": "^5.0.0",
+    "@apollo/server": "^5.0.0 || ^6.0.0",
     "koa": "^3.0.0"
   },
   "packageManager": "pnpm@12.6.0"
