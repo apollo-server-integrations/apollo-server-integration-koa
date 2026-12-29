@@ -32,7 +32,7 @@ jobs:
         run: pnpm install
 
       - name: Create Release Pull Request / NPM Publish
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           publish: pnpm publish-changeset
         env:
